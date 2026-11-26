@@ -1,0 +1,5 @@
+# KiCad local/backup files
+*-backups/
+fp-info-cache
+*.lck
+~*
